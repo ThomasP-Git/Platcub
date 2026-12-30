@@ -17,11 +17,9 @@ Jeu de plateforme en 2D fait avec **Unity** et **C#** : saute de bloc en bloc à
 |---|---|
 | Flèches gauche / droite | Se déplacer |
 | Espace | Sauter (2 fois pour le double saut) |
-| Clavier QWERTY | Clavier AZERTY | Action |
-|---|---|---|
-| A / D | Q / D | Se déplacer |
-| W | Z | Sauter |
-| Espace | Espace | Coup de pied |
+| Clavier QWERTY | Clavier AZERTY |
+| A / D | Q / D |
+| Espace | Sauter |
 
 ## Ce que j'ai codé
 | Script | Rôle |
